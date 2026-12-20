@@ -1,0 +1,481 @@
+Warning: truncated output (original token count: 26941)
+Total output lines: 726
+
+{
+  "settings": {
+    "model": "qwen2.5:3b-instruct-q4_K_M",
+    "tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+    "ollama_version": "0.40.12",
+    "num_ctx": 2048,
+    "model_max_context": 32768,
+    "chunk_sizes": [
+      700,
+      1000
+    ],
+    "temperature": 0.0,
+    "seed": 42,
+    "map_max_tokens": 220,
+    "reduce_max_tokens": 700,
+    "baseline_max_tokens": 700,
+    "overlap_tokens": 0,
+    "source_path": "data/source.txt",
+    "reference_path": "data/reference_summary.txt",
+    "ollama_url": "http://localhost:11434"
+  },
+  "source_tokens": 42947,
+  "reference_path": "C:\\Users\\01yus\\OneDrive\\Desktop\\proje 3\\data\\reference_summary.txt",
+  "reference_sha256": "89c778b145b62fe99bdd069743df92cdfed9cad5ed74ba796d058660cd961b29",
+  "runs": [
+    {
+      "chunk_size": 700,
+      "chunks": 62,
+      "map_outputs": [
+        {
+          "chunk": 1,
+          "text": "**The Time Machine**\n\nAn Invention\n\nby H. G. Wells\n\n**CONTENTS**\n\nI. Introduction\n\nII. The Machine\n\nIII. The Time Traveller Returns\n\nIV. Time Travelling\n\nV. In the Golden Age\n\nVI. The Sunset of Mankind\n\nVII. A Sudden Shock\n\nVIII. Explanation\n\nIX. The Morlocks\n\nX. When Night Came\n\nXI. The Palace of Green Porcelain\n\nXII. In the Darkness\n\nXIII. The Trap of the White Sphinx\n\nXIV. The Further Vision\n\nXV. The Time Traveller’s Return\n\nXVI. After the Story\n\n**I. Introduction**\n\nThe Time Traveller, speaking earnestly, expounded a complex idea to us. His eyes sparkled, and his usually pale face was flushed and animated. The fire burned brightly, and the soft radiance of the incandescent lights in the silver lilies illuminated the bubbles in our glasses. Our chairs, his patented design, embraced and caressed us rather than merely accommodating us. The atmosphere was relaxed",
+          "prompt_eval_count": 751,
+          "eval_count": 220
+        },
+        {
+          "chunk": 2,
+          "text": "The young man described a clear concept of the Fourth Dimension, which he claimed was merely another way of viewing time. The Time Traveller elaborated, explaining that space, traditionally thought of as having three dimensions (length, breadth, and thickness), could be extended to four dimensions. He suggested that this Fourth Dimension could be visualized as a model of a three-dimensional solid, representing a four-dimensional being. The Time Traveller provided an example of a person's development over time, suggesting that each age could be seen as a section of a four-dimensional being. The Time Traveller also mentioned that scientific diagrams, such as a weather record, indicated that time could be considered a fourth dimension of space. The Medical Man questioned this, suggesting that if time is indeed a fourth dimension, it should behave differently from the other dimensions.",
+          "prompt_eval_count": 755,
+          "eval_count": 166
+        },
+        {
+          "chunk": 3,
+          "text": "The passage discusses the limitations of movement in time compared to space. The Time Traveller argues that humans can move freely in two spatial dimensions (right and left, backward and forward), but are limited by gravity in vertical movement. He suggests that mental existence moves uniformly along the Time-Dimension from birth to death. The Medical Man counters by mentioning balloons, allowing for some vertical movement. The Psychologist points out that humans cannot move freely in time, but the Time Traveller counters by explaining that recalling past events involves moving back in time. He proposes a hypothetical machine that could move freely in both space and time, which the historian suggests would be useful for historical verification. The passage ends with the Time Traveller asserting that such a machine is possible, despite objections based on logical consistency.",
+          "prompt_eval_count": 751,
+          "eval_count": 157
+        },
+        {
+          "chunk": 4,
+          "text": "The Very Young Man begins by speculating that one can learn ancient Greek directly from Homer and Plato. He then mentions that German scholars have improved the study of Greek. The Very Young Man also discusses the potential for investing money at interest, hinting at a future-oriented perspective. I, speaking, mention the possibility of discovering a society based on strict communism. The Psychologist expresses skepticism about these ideas, leading to a discussion about experimental verification. The Time Traveller enters, smiling faintly, and leaves the room, leaving the group in suspense.\n\nII. The Machine\n\nThe Time Traveller holds a metallic framework in his hand, about the size of a small clock, intricately crafted. It contains ivory and a transparent crystalline substance. The Psychologist, intrigued, asks for a detailed explanation, but the Time Traveller's account would be unaccountable if accepted. He places a small octagonal table in front of the fire, setting the mechanism on it. He then sits down, and the room is brightly illuminated by candles and a lamp. The group, including the Very Young Man,",
+          "prompt_eval_count": 753,
+          "eval_count": 220
+        },
+        {
+          "chunk": 5,
+          "text": "The Time Traveller presented a model machine capable of traveling through time. It was described as oddly asymmetrical with a twinkling bar and two levers—one for future travel and the other for reversing motion. The Medical Man praised its craftsmanship, but the Time Traveller insisted it was genuine. After the group imitated the machine's operation, the Time Traveller pressed the lever, causing the machine to vanish into the future. The machine briefly appeared ghost-like before disappearing completely. The group was silent for a moment, with Filby expressing disbelief. The Time Traveller then demonstrated the machine's authenticity by having the Psychologist press the lever, causing the machine to vanish. The Medical Man questioned the Time Traveller's claims, to which the Time Traveller responded that he had a larger, nearly completed machine in the laboratory, planning to make a journey with it.",
+          "prompt_eval_count": 756,
+          "eval_count": 174
+        },
+        {
+          "chunk": 6,
+          "text": "The Time Traveller claimed that a machine had traveled into the past, which puzzled the Psychologist and Mayor. The Psychologist explained that if the machine had traveled into the past, it would have been visible in the room at various past times. The Time Traveller countered by suggesting that the machine might be traveling at a speed much faster than the observer, creating a diluted impression. The group then visited the Time Traveller's laboratory, where they saw a larger version of the machine, composed of various materials like nickel, ivory, and rock crystal. The Medical Man questioned the seriousness of the Time Traveller's claims, suspecting it might be a trick.",
+          "prompt_eval_count": 754,
+          "eval_count": 133
+        },
+        {
+          "chunk": 7,
+          "text": "The passage describes the Time Traveller's return and the initial skepticism of his Time Machine among the group. The Time Traveller, known for his cleverness, was initially doubted by the others. They were particularly curious about the model and its trick of blowing out a candle. The narrator recalls discussing this with the Medical Man, who had seen a similar device at Tübingen. Despite the initial skepticism, the group continued to meet, with the Time Traveller explaining his absence and rescheduling dinner. The passage ends with the narrator noting that only the Psychologist and the narrator himself had attended the previous dinner.",
+          "prompt_eval_count": 754,
+          "eval_count": 124
+        },
+        {
+          "chunk": 8,
+          "text": "The Time Traveller, unseen all evening, suddenly appeared at the dinner table. Speculation ensued about his absence, and the Psychologist attempted to explain the \"ingenious paradox\" witnessed earlier. The door opened, revealing the Time Traveller, who appeared disheveled and pale. The Medical Man, the first to see him, exclaimed in surprise. The Time Traveller, who had been dazed by the light, eventually entered the room. He walked with a limp, and the group was silent, expecting him to speak. He remained silent, approaching the table and motioning for wine. He drank, seemed to recover, and requested more. His eyes brightened, and he began to speak, initially hesitantly, explaining his journey and his need to wash and dress before continuing his explanation.",
+          "prompt_eval_count": 743,
+          "eval_count": 163
+        },
+        {
+          "chunk": 9,
+          "text": "The passage describes a dinner party where a guest, likely a scientist, arrives wearing only tattered, blood-stained socks. The narrator considers following him but decides against it, remembering the guest's dislike of fuss. The conversation at the dinner table shifts to speculation about the scientist's unusual behavior, including his time travel. The Medical Man, Editor, Silent Man, and Journalist all express disbelief, with the Editor resorting to ridicule. The Time Traveller, who had traveled to the middle of the following week, arrives dressed normally but with a haggard appearance. The conversation turns to his time travel, with the Editor questioning its feasibility. The Time Traveller, despite his skepticism, insists on eating first. The narrator then asks if he has traveled in time, to which the Time Traveller confirms.",
+          "prompt_eval_count": 747,
+          "eval_count": 164
+        },
+        {
+          "chunk": 10,
+          "text": "The Editor remarked that he would give a shilling for a verbatim note. The Time Traveller, who had been drinking wine, started the dinner awkwardly. The Journalist tried to ease the tension with anecdotes, while the Time Traveller ate voraciously. The Medical Man smoked and watched, and the Silent Man, who was usually clumsy, drank with determination. The Time Traveller then apologized for his hunger and announced he had had an \"amazing time.\" He invited the group to the smoking room, where he introduced three new guests: Blank, Dash, and Chose. The Editor dismissed the story as a paradox. The Time Traveller insisted on telling his tale, emphasizing its truth and his exhaustion. He agreed to no interruptions and began his story, initially speaking in a weary tone but becoming more animated. The narrator noted the inadequacy of writing down the story, as it could not capture the speaker's sincerity or the intonation of his voice. The group agreed to listen without interruption.",
+          "prompt_eval_count": 750,
+          "eval_count": 205
+        },
+        {
+          "chunk": 11,
+          "text": "The passage describes the initial journey of the Time Traveller's machine. Initially, the travelers glanced at each other, then focused solely on the Time Traveller's face. The machine, though incomplete, was operational. The Time Traveller, feeling a sense of wonder, started the machine and immediately found himself transported to a different time and place. The passage notes the unpleasant sensations of time travel, including a disorienting feeling of motion and the rapid succession of days and nights. The traveler describes the machine's sudden and unexpected transition from the laboratory to the open air, with the sun rapidly crossing the sky.",
+          "prompt_eval_count": 759,
+          "eval_count": 123
+        },
+        {
+          "chunk": 12,
+          "text": "The passage describes the narrator's rapid journey through a surreal landscape, where the moon and stars appear as fleeting phenomena. The environment transforms, with misty, changing landscapes and buildings that rise and vanish. The narrator experiences a transition from initial discomfort to a state of exhilaration, merging into curiosity and dread about the future. The passage ends with the narrator realizing the risk of encountering any substance in the space they occupy, prompting a return to reality.",
+          "prompt_eval_count": 748,
+          "eval_count": 90
+        },
+        {
+          "chunk": 13,
+          "text": "The passage describes a traveler experiencing a high-speed journey through time, which initially seemed inconsequential. However, the risk of coming to a stop and potentially causing a catastrophic reaction was a recurring concern. The traveler, feeling increasingly nervous due to the machine's strangeness and the sensation of prolonged falling, decided to stop the machine immediately. This decision led to a sudden stop, causing the traveler to be flung through the air. The traveler then found themselves in a garden, where they encountered a colossal, weather-worn statue resembling a winged sphinx. Despite the traveler's initial irritation at being wet, they observed the statue with a sense of wonder, noting its weathered appearance and the unsettling feeling of being watched.",
+          "prompt_eval_count": 748,
+          "eval_count": 145
+        },
+        {
+          "chunk": 14,
+          "text": "The narrator observes a dense hailstorm, which seems to advance and recede with the movement of the hail. After a momentary distraction, they see the hail curtain wear away and the sky lighten. This prompts a vivid and terrifying mental projection of what might happen if the veil of haze were lifted, imagining a future where cruelty has become common, humanity has degenerated, and the world might be inhabited by monstrous, inhuman beings. The narrator feels a sudden panic and attempts to adjust the Time Machine, which fails. They then see a group of figures in rich robes and hear approaching voices. The narrator, now more curious than fearful, looks more closely at this future world, where a small, bare-legged figure in a purple tunic approaches.",
+          "prompt_eval_count": 754,
+          "eval_count": 151
+        },
+        {
+          "chunk": 15,
+          "text": "The passage describes a character who appears beautiful and graceful but frail. His presence rekindles the narrator's confidence. He speaks in an unfamiliar, sweet language and approaches the narrator with a laugh. The narrator, unsure of the creatures' language, gestures to the Time Machine and himself, and the creatures respond by mimicking thunder. The narrator notes the creatures' unique features, such as curly hair ending at the neck, small ears, and small, bright red lips. Despite their apparent fragility, the creatures seem to lack interest in communication. The narrator begins a conversation, pointing to the Time Machine and himself, and the creatures imitate thunder.",
+          "prompt_eval_count": 745,
+          "eval_count": 131
+        },
+        {
+          "chunk": 16,
+          "text": "The passage describes a meeting with people from the year 8200, who were intellectually immature, as evidenced by their inability to understand the narrator's advanced knowledge. The narrator had anticipated a highly intellectual and knowledgeable society, but instead encountered a group that asked if he had come from a thunderstorm. This led to a judgment of their frailty and a sense of futility. The people then presented the narrator with flowers and invited him to a grand building. The narrator's initial confident expectations of a profound and intellectual society were replaced by amusement. Inside the building, the narrator observed a garden-like setting with strange flowers and was surrounded by brightly dressed people. The hall they entered was hung with brown and had partially glazed windows.",
+          "prompt_eval_count": 753,
+          "eval_count": 147
+        },
+        {
+          "chunk": 17,
+          "text": "The passage describes a dilapidated hall where the narrator dined on strange fruits and flowers. The floor is made of hard, worn white metal blocks, and the tables are raised slabs of polished stone. The hall, though dilapidated, is rich and picturesque. The narrator observes that the people, all dressed in soft, strong material, are strict vegetarians. The narrator decides to learn their language, starting with gestures and sounds, which initially met with surprise or laughter, but eventually led to understanding.",
+          "prompt_eval_count": 752,
+          "eval_count": 104
+        },
+        {
+          "chunk": 18,
+          "text": "The author initially attempted to communicate with the inhabitants of a distant world, causing amusement. However, they soon realized the inhabitants were uninterested, preferring to explore other objects. The author then observed that these inhabitants quickly left after initial curiosity. The author noted that these inhabitants were indifferent and easily distracted. The author decided to observe the planet from a distant hilltop, where they observed ruins of a former structure, which later led to a strange experience.",
+          "prompt_eval_count": 751,
+          "eval_count": 90
+        },
+        {
+          "chunk": 19,
+          "text": "The passage describes the narrator's realization that all small houses and cottages have vanished, replaced by palace-like buildings. The narrator speculates that these people live in a communist society, where everyone wears the same clothing and has similar appearances, suggesting a lack of gender and class distinctions. The children are described as miniature versions of their parents. The narrator observes that in such a society, the need for families and specialized occupations disappears. He then encounters a yellow metal seat with griffin-like armrests, which he finds beautiful and evokes a sense of freedom and adventure.",
+          "prompt_eval_count": 751,
+          "eval_count": 115
+        },
+        {
+          "chunk": 20,
+          "text": "The passage describes a utopian vision of a future Earth where humanity has achieved significant progress in sanitation, agriculture, and civilisation. The author observes a world where nature is largely under control, with few weeds or pests, and abundant fruits and flowers. He interprets this as humanity reaching a stage where it has successfully addressed the need for security, leading to a weakening of natural resilience and a preference for feebleness. The author sees this as a logical consequence of humanity's efforts to improve its conditions, resulting in a world where diseases have been eradicated and preventive medicine has achieved its ideal. However, he notes that this interpretation is only half-truthful, as he has only glimpsed one facet of the truth.",
+          "prompt_eval_count": 755,
+          "eval_count": 146
+        },
+        {
+          "chunk": 21,
+          "text": "The passage describes a utopian society where humans live in splendid shelters, are clothed, and engage in no labor. The author suggests that this state of affairs is the result of changes affecting both biological processes and human intelligence, leading to a cessation of population growth and the elimination of social and economic struggles. The author attributes these changes to the principles of natural selection, where the strong and intelligent survive, and the weaker are eliminated. The institution of the family and related emotions, such as jealousy and parental devotion, are seen as justified by the perceived dangers of the young.\n\nThe author then reflects on the physical characteristics of the inhabitants, noting the absence of the physical struggles and diseases that previously existed. This leads to a belief in a perfect conquest of nature. However, the author also notes that under these new conditions, the previously adaptive human energy and desires, such as physical courage and the love of battle, are now seen as weaknesses. The author suggests that in a state of perfect comfort and security, power and strength would be out of place, as they are no longer necessary for survival.\n\nThe passage",
+          "prompt_eval_count": 745,
+          "eval_count": 220
+        },
+        {
+          "chunk": 22,
+          "text": "The passage describes a moment of contemplation about the end of a great peace, followed by a vivid description of a full moon rising. The narrator, feeling a sudden shock, decides to descend a hill to find shelter. He notices the White Sphinx and the lawn, but doubts his perception, only to realize he was correct. This realization causes him to fear losing his own time period and world, leading him to run down the hill in fear. The passage ends with the narrator running, his breath coming in pain, certain that the Time Machine, which he believed was nearby, has been moved.",
+          "prompt_eval_count": 759,
+          "eval_count": 120
+        },
+        {
+          "chunk": 23,
+          "text": "The narrator, not young, curses his foolishness in leaving his machine and searches for the missing mechanism. He finds no trace of the thing on the lawn. Terrified, he confronts a leprous sphinx, mocking his distress. He imagines the little people might have hidden the machine, but doubts their capability. He searches the area, imagining the machine could be in space. He then recalls running and shaking the little people, who were initially startled and frightened. He finds a second hall with sleeping little people, who are initially confused and frightened by his appearance. He attempts to rouse fear in them, realizing his actions might be foolish under the circumstances.",
+          "prompt_eval_count": 757,
+          "eval_count": 136
+        },
+        {
+          "chunk": 24,
+          "text": "The narrator dashed down a match, knocking someone over and running into the dining hall under the moonlight. Terrified cries and feet running were heard. The narrator rambled, feeling cut off from his kind, and raged against God and fate. They experienced fatigue and despair, searching for answers in the ruins and shadows. Eventually, they lay near a sphinx, weeping with misery and anger at their strength's loss. They slept, and upon waking, sparrows were within reach. The narrator sat up, trying to recall how they arrived and why they felt deserted. They realized they had lost a machine overnight and decided to remain calm and patient, learning the local methods to recover it. The morning's freshness made them seek an equal freshness, and they examined the ground around a small lawn, engaging in futile questioning with the locals, who did not understand their gestures. The narrator struggled to control his fear and anger, which led him to find comfort in the turf's advice. He discovered a groove in the ground.",
+          "prompt_eval_count": 759,
+          "eval_count": 208
+        },
+        {
+          "chunk": 25,
+          "text": "The passage describes the author's discovery of a pedestal containing a Time Machine, which was hollow and had panels that appeared to be doors. The pedestal was made of bronze and highly decorated. The author attempted to open the pedestal, but the inhabitants of the area, clad in orange, reacted negatively. The author tried again with a white person, who also refused to open the pedestal. The author then resorted to physical means, banging on the bronze panels and using a pebble to damage the decorations. Despite these efforts, the inhabitants remained unresponsive. The author then sat and waited, but grew restless. Eventually, the author left the area, stating that he would need to leave the sphinx alone to retrieve the Time Machine.",
+          "prompt_eval_count": 757,
+          "eval_count": 147
+        },
+        {
+          "chunk": 26,
+          "text": "The passage discusses the narrator's frustration with a mysterious bronze door, feeling helpless and trapped. The narrator reflects on his years of study and toil to enter the future, only to find himself in a similar predicament. He realizes he has created a complicated and hopeless situation for himself. The narrator then muses on the absurdity of his situation, comparing his efforts to enter the future to the avoidance of \"little people\" by the \"big people.\" He notes the simplicity of the language and the abundance of natural features like hills, trees, and water. He also mentions circular wells, some of which are very deep. The passage ends by noting that despite his efforts, he remains confined to a small area around his point of arrival.",
+          "prompt_eval_count": 747,
+          "eval_count": 149
+        },
+        {
+          "chunk": 27,
+          "text": "The narrator heard rhythmic thuds, which he connected to a system of underground ventilation. He observed that matches caused air currents to set down shafts, and that paper was swiftly drawn out. He theorized about a vast subterranean ventilation system, associating it with the people's sanitary apparatus. However, he later realized this conclusion was incorrect. During his time in this future, he learned little about plumbing, bells, and conveyance systems. He noted the absence of crematoria or tombs, and wondered if these were located beyond his explorations. He also observed that the elderly and infirm were absent, which puzzled him. Initially, he believed in an automatic civilization and a decadent humanity, but this satisfaction did not last. He could not think of any other theory.",
+          "prompt_eval_count": 759,
+          "eval_count": 160
+        },
+        {
+          "chunk": 28,
+          "text": "The passage describes a society of small, seemingly uncreative beings who wear pleasant fabrics and simple metal sandals. They spend their days playing, bathing, and engaging in half-playful lovemaking. The author, who has a Time Machine, finds them strange and unable to solve basic problems like maintaining their society. He meets a friend, a woman named Weena, who presents him with a garland of flowers. The author, feeling desolate, reciprocates her kindness and forms a brief, intense friendship with her. This friendship ends after a week.",
+          "prompt_eval_count": 750,
+          "eval_count": 113
+        },
+        {
+          "chunk": 29,
+          "text": "The protagonist's companion, resembling a child, was attached to her constantly, clinging to her and calling after her when she left. Despite her distress, the protagonist felt she had to face the problems of the world. Initially, she thought her companion's affection was merely childish, but later realized it was a profound bond. The companion's fear of the dark and shadows made her feel like a homecoming when the protagonist returned to the area. The protagonist eventually slept with her companion for five nights, including the last one. However, the passage abruptly ends, leaving the exact night of her rescue unclear.",
+          "prompt_eval_count": 752,
+          "eval_count": 121
+        },
+        {
+          "chunk": 30,
+          "text": "The passage describes the narrator's early morning observations in a palace, where he initially sees ghostly figures moving among the ruins. The scene is dim, with the sky colorless and the ground somber. The narrator sees three apparitions, initially mistaking them for ghosts. As the dawn breaks, he realizes these figures were merely creatures of the half-light. The narrator speculates that these apparitions might be ghosts from previous generations, given the extreme heat of the Golden Age. Later, he associates these apparitions with a white animal he had encountered earlier. The passage ends with a description of a strange event during a particularly hot morning, where the narrator found a narrow gallery in a ruined building, which initially appeared impenetrably dark.",
+          "prompt_eval_count": 753,
+          "eval_count": 150
+        },
+        {
+          "chunk": 31,
+          "text": "The passage describes a narrator encountering a strange, ape-like creature in a dark, ruined area. Initially terrified, the narrator advances cautiously and touches something soft, causing the creature to flee. The narrator follows the creature into a well-like opening, where they see a small, white, spider-like creature with large eyes. The narrator is unsure if the creature is human or not, leading to a realization that humans have differentiated into two distinct species: the civilized humans of the upper world and the nocturnal, bleached, and possibly degenerate species that the narrator has encountered. The narrator speculates that the underground ventilation system might be related to the creature's presence.",
+          "prompt_eval_count": 758,
+          "eval_count": 133
+        },
+        {
+          "chunk": 32,
+          "text": "The passage describes a character's descent into a well, encountering beautiful inhabitants of the Overworld. Despite initial fear, the character learns that the inhabitants consider the well a taboo subject. The character then deduces that the inhabitants are subterranean, based on their appearance and behavior. Ventilating shafts and wells are observed, suggesting these subterranean inhabitants live in an artificial underground world. The character theorizes that the subterranean race performs necessary tasks for the daylight race, but soon realizes their theory is inadequate. The passage ends with the character contemplating the implications of this new view on economic problems.",
+          "prompt_eval_count": 755,
+          "eval_count": 123
+        },
+        {
+          "chunk": 33,
+          "text": "The passage suggests that the widening social and economic gap between capitalists and laborers is the key to understanding the future of society. The author notes that there is a growing tendency to utilize underground space for less ornamental purposes, such as the Metropolitan Railway and various subways. This tendency indicates that industry is increasingly moving underground, with factories and workrooms deepening and expanding. The author speculates that this shift could lead to a scenario where workers are isolated from the surface, living in artificial conditions. \n\nThe widening gap between the rich and the poor is also noted, with the rich closing off portions of land to the poor. This widening gap will reduce intermarriage between classes, potentially leading to a permanent stratification of society. The author envisions that above ground, the wealthy will pursue pleasure, comfort, and beauty, while below ground, workers will adapt to their labor conditions, paying rent for ventilation or facing dire consequences if they refuse. \n\nThe author's utopian vision has evolved; instead of a triumph of moral education and general cooperation, he now sees a real aristocracy using perfected science",
+          "prompt_eval_count": 751,
+          "eval_count": 220
+        },
+        {
+          "chunk": 34,
+          "text": "The passage suggests that a balanced civilization in the Overworld, characterized by excessive security, had degenerated over time, leading to a decline in size, strength, and intelligence. The author speculates that the Undergrounders, known as Morlocks, underwent a more profound transformation. The author encountered troubling doubts about the Morlocks, including why they took his Time Machine and why they were afraid of the dark. The author's interactions with Weena, a Golden Age inhabitant, revealed her fear of the Morlocks, leading to her tears. The author then focused on erasing signs of her human heritage from Weena. The author's investigation into the Morlocks was delayed due to his discomfort with their pallid, cold bodies. The author felt a sense of unease and fear, which he attributed to the Morlocks' presence and the impending darkness.",
+          "prompt_eval_count": 747,
+          "eval_count": 172
+        },
+        {
+          "chunk": 35,
+          "text": "The passage describes the author's attempt to explore an underground mystery, which he found too daunting to face alone. He initially felt compelled to continue despite his fear, driven by a sense of restlessness and insecurity. However, he later realized his curiosity was merely a way to avoid confronting a dread experience. He decided to proceed alone, heading to a well near granite and aluminium ruins. His companion, Little Weena, initially supported him but became distressed when he leaned over the well's mouth. Despite her protests, he climbed down the well, using metallic bars for support. The descent was perilous, with one bar bending under his weight, nearly causing him to fall. He eventually reached the well's throat, where he could see Little Weena's agonized face from above.",
+          "prompt_eval_count": 759,
+          "eval_count": 157
+        },
+        {
+          "chunk": 36,
+          "text": "The narrator continued to descend a steep shaft, acutely aware of the pain in his arms and back. A small blue aperture, containing a visible star, was the only light source. Little Weena's head appeared as a black projection. The oppressive sound of machinery below grew louder. Everything above the aperture was pitch black, and Weena had disappeared. The narrator felt intense discomfort and relief when he saw a narrow tunnel with a horizontal opening. He lay down to rest, but the darkness and the oppressive machinery below continued to distress him. He was startled by a hand touching his face, and he saw three small, white creatures retreating in the light. They were unusually large-eyed and did not seem afraid of him, but fled when he struck a match. The narrator tried to call to them but could not understand their language. He decided to explore further, finding the walls falling away to reveal a vast, dark cavern. Great, shadowy shapes rose from the darkness, casting grotesque shadows. The narrator's memory of this place was vague.",
+          "prompt_eval_count": 756,
+          "eval_count": 212
+        },
+        {
+          "chunk": 37,
+          "text": "The passage describes a dark, oppressive environment with a faint smell of blood. A table of white metal with what appears to be a meal is found somewhere in the central vista. The narrator realizes the Morlocks are carnivorous. The passage mentions the narrator's fear and lack of preparation, including a shortage of matches. He encounters unseen creatures, feeling their presence and smelling them. The narrator attempts to escape by striking a match, but the light is soon extinguished.",
+          "prompt_eval_count": 751,
+          "eval_count": 94
+        },
+        {
+          "chunk": 38,
+          "text": "The passage describes the narrator's encounter with Morlocks, who attempt to drag him back. Despite his efforts, he manages to escape and climb up a shaft, where he briefly rests before being grabbed again. He eventually escapes and reaches the surface, where he is greeted by the Eloi. However, he then encounters the Morlocks again, this time in greater danger. The darkness of the new moon becomes a looming threat, as the narrator feels like a trapped animal, fearing imminent danger.",
+          "prompt_eval_count": 760,
+          "eval_count": 99
+        },
+        {
+          "chunk": 39,
+          "text": "The moon was waning, with progressively longer intervals of darkness. The narrator understood some of the fear Upperworld people felt about the dark. He suspected the Morlocks, who lived underground, were responsible for the darkness under the new moon. He discarded his previous hypothesis that the Upperworld people were once the favored aristocracy. Instead, he believed the two species, the Eloi and the Morlocks, were evolving into a new relationship. The Eloi, once beautiful but now futile,…8941 tokens truncated…d under a sunset, noting the absence of hedges, signs of ownership, and agricultural evidence. The narrator interpreted this scene as a reflection of humanity's waning, with the social effort leading to a society where life is more secure. The narrator speculates that sanitation and agriculture are still in their early stages, with progress made in improving plants and animals through selective breeding. The narrator envisions a future where the balance between animals and plants will be readjusted to suit human needs, with the air free of pests and the earth free of weeds. The narrator also notes the absence of contagious diseases and the profound effects of these changes on the processes of decay and putrefaction. The passage concludes by suggesting that social advancements have led to a society where people are housed in splendid shelters and clothed in luxury, yet engaged in no toil.",
+          "prompt_eval_count": 1056,
+          "eval_count": 211
+        },
+        {
+          "chunk": 15,
+          "text": "The passage describes a golden evening where the narrator imagines a social paradise, suggesting that the struggle of commerce and population growth have ended. The narrator speculates that human intelligence and vigor are adaptations to harsh conditions, such as those that favor the strong and intelligent. However, the narrator also perceives a growing sentiment against the harsher aspects of human nature, like jealousy and fierce maternal instincts, which seem out of place in a world of perfect comfort and security.\n\nThe narrator reflects on the physical and intellectual strength of past human societies, noting how such traits might be detrimental in a peaceful, secure environment. He speculates that the energy that once drove human societies towards physical and intellectual strength would now be wasted, leading to a decline in creativity and artistry. The narrator also considers the possibility that population checks might have inadvertently led to a decline in population.\n\nAs the narrator contemplates these ideas, a full moon appears, and he decides to find shelter. He notices the White Sphinx and its surroundings, including a silver birch, rhododendron bushes, and a small lawn.",
+          "prompt_eval_count": 1058,
+          "eval_count": 218
+        },
+        {
+          "chunk": 16,
+          "text": "The passage describes the narrator's realization that the Time Machine has been moved, causing him great anxiety and fear. Initially, he believes the machine is still in its original location but later realizes it has been hidden under bushes. This discovery triggers a panic attack, leading him to run frantically in search of the machine. Despite his efforts, he cannot find it, and he feels a sense of helplessness and fear. The narrator's frantic search is interrupted by a confrontation with the little people, who are initially startled by his appearance. He attempts to locate the machine by shouting and shaking them, but his actions seem foolish given the circumstances. The narrator's confusion and fear are evident throughout, as he struggles to understand the disappearance of his invention and the presence of these unknown beings.",
+          "prompt_eval_count": 1053,
+          "eval_count": 156
+        },
+        {
+          "chunk": 17,
+          "text": "The passage describes the narrator's chaotic and desperate journey after losing the Time Machine. They heard cries and ran through a dining hall under the moonlight, feeling isolated and overwhelmed. The narrator raged against fate, feeling hopelessly cut off from their kind. They eventually fell asleep, only to wake up in the morning to find sparrows nearby. The next day, the narrator tried to recall how they arrived and why they felt abandoned. They deduced that the machine had been taken away and decided to be calm and patient, searching for it. The narrator examined the ground and found a groove, leading them to believe the machine was inside a bronze pedestal. Despite their efforts, they couldn't open the pedestal, leaving the exact circumstances of the machine's disappearance uncertain.",
+          "prompt_eval_count": 1055,
+          "eval_count": 154
+        },
+        {
+          "chunk": 18,
+          "text": "The passage describes the narrator's attempts to communicate with a delicate-minded woman and a group of small, humanoid beings. Initially, he tries to communicate with a young man in white, but fails. He then becomes frustrated and attempts to communicate with the Time Machine, which he believes is hidden behind the sphinx. His attempts to communicate with the small people, including hammering at the bronze doors, are unsuccessful. The narrator reflects on his situation, realizing he has created a complicated and hopeless trap for himself. He then considers the absurdity of his predicament, realizing he has spent years studying to enter the future only to be trapped there. The small people avoid him, and he deduces that they may be avoiding him due to his actions. The narrator decides to store his thoughts about the Time Machine and the sphinx in memory until he can understand the language of the small people better. He notes that the world, as seen from his vantage point, is rich and varied, with circular wells being a notable feature.",
+          "prompt_eval_count": 1042,
+          "eval_count": 206
+        },
+        {
+          "chunk": 19,
+          "text": "The passage describes a series of mysterious underground wells, each rimmed with bronze and protected by a cupola. The narrator observes that these wells emit a steady current of air and occasionally suck objects into their depths. He connects these wells to tall towers, suggesting a system of subterranean ventilation. Initially, he associates this system with the sanitary apparatus of the inhabitants, but later realizes this conclusion is incorrect. The narrator notes that during his time in this future world, he learned little about practical matters like drains, bells, and conveyance systems, as these details are inaccessible to a real traveler in such realities. He speculates that the inhabitants might have crematoria or cemeteries beyond his explorations. The passage also mentions that the people are clothed in pleasant fabrics and have complex metal sandals, yet no machinery or workshops are present. The narrator theorizes that the Time Machine was placed in the hollow pedestal of the White Sphinx, but he cannot explain why. He observes that the wells emit a current of air but no water.",
+          "prompt_eval_count": 1041,
+          "eval_count": 209
+        },
+        {
+          "chunk": 20,
+          "text": "The passage describes the narrator's encounter with a mysterious world inhabited by small, seemingly childlike beings. On the third day of his visit, he found an inscription in clear English interspersed with unknown words. This led to his discovery of a world he initially felt was deficient in its lack of help for a drowning creature. He then met a woman-like creature named Weena, who presented him with a garland of flowers and became his companion. Their friendship lasted a week, during which the narrator appreciated Weena's kindness and her apparent affection for him. However, he struggled with her distress when he had to leave her, feeling both troubled and comforted by her devotion. The passage also mentions that Weena had a fear of darkness, which the narrator observed and found intriguing.",
+          "prompt_eval_count": 1047,
+          "eval_count": 158
+        },
+        {
+          "chunk": 21,
+          "text": "In the passage, the narrator insists on sleeping away from a group of slumbering individuals. Weena's odd affection for him led to her sleeping with him for five nights, including the last one. The narrator recalls waking up one morning, disturbed by unpleasant dreams and a strange sensation of grey animals. He goes outside to observe the dawn, noticing eerie, half-light conditions and seeing what he believes to be ghostly figures. These figures vanish as the sun rises, and the narrator associates them with a white animal he had encountered earlier. The passage then shifts to describe the unusually hot climate of the Golden Age, attributing the warmth to the sun being hotter or the Earth being closer to the sun. The narrator recounts finding a dark gallery in a ruined structure, where he encounters a pair of glowing eyes watching him. This encounter triggers a sense of fear and instinctive dread.",
+          "prompt_eval_count": 1059,
+          "eval_count": 177
+        },
+        {
+          "chunk": 22,
+          "text": "The passage describes a narrator's encounter with a strange, ape-like creature in a sunlit space, which he initially mistook for a human. The creature vanished down a shaft, leading the narrator to reconsider his understanding of human evolution. He began to suspect that the underground species, which he had glimpsed, was also part of humanity's lineage. The narrator's thoughts turned to the underground ventilation system and the mysterious \"wells,\" suggesting that the underground species might be related to the peaceful inhabitants of the Overworld. The narrator's mind was in turmoil, and he was conflicted about his next steps, both fearful and curious. He wondered about the significance of the underground species and the mysteries surrounding the ventilation system, the wells, and the bronze gates. The passage hints at a new understanding of human evolution and the potential solution to an economic problem, though the narrator's thoughts were still in flux.",
+          "prompt_eval_count": 1059,
+          "eval_count": 182
+        },
+        {
+          "chunk": 23,
+          "text": "The passage discusses the hypothesis of an underground civilization, suggesting that the characteristics of nocturnal animals, such as large eyes and a tendency to move from light to dark, indicate the presence of such a society. The author proposes that this underground civilization, characterized by extensive ventilation shafts and wells, was responsible for the comfort of the daylight race. The author then shifts to discuss the social implications, proposing that the widening gap between the rich and the poor, combined with the increasing use of underground spaces, could lead to a division between the \"Haves\" (those living above ground) and the \"Have-nots\" (those living underground). The author theorizes that this underground society would be characterized by a balance where the \"Have-nots\" would pay for the ventilation of their dwellings, and those who were miserable and rebellious would perish. The author concludes that this underground civilization would eventually become as well adapted to its environment as the surface dwellers were to theirs, and that the refined beauty and pallor of the underground inhabitants would be a natural outcome. The author then reflects on his theory",
+          "prompt_eval_count": 1046,
+          "eval_count": 220
+        },
+        {
+          "chunk": 24,
+          "text": "The passage discusses the author's theory about the decline of a balanced civilization in the Undergrounders, suggesting it had degenerated significantly compared to the \"Eloi,\" a beautiful race. The author initially suspects the Morlocks, a mysterious underground creature, as the ones who took his time machine. He encounters the Morlocks, finding them repulsive and cold, and becomes increasingly concerned about their presence. The author's restlessness and doubts lead him to explore further, observing a large green structure in the distance, which he believes might have a different purpose. Despite his reservations, he decides to continue his explorations, but his fear of the darkness and his loneliness prevent him from fully committing.",
+          "prompt_eval_count": 1055,
+          "eval_count": 138
+        },
+        {
+          "chunk": 25,
+          "text": "The passage describes the narrator's descent into a well near the ruins, accompanied by a small creature named Little Weena. Initially curious about the Palace of Green Porcelain, the narrator decides to descend without further delay. Little Weena initially encourages the descent but becomes distressed when the narrator leans over the well's mouth. The narrator, feeling the need to proceed, uses climbing hooks to descend, which causes him to feel cramped and fatigued. The descent is further complicated when one of the hooks bends, nearly causing the narrator to fall. He eventually finds a narrow horizontal tunnel where he can rest, but the darkness and the presence of other creatures, which seem to be afraid of light, causes him distress. Despite his discomfort, he continues to explore, eventually hearing the sound of machinery and finding the walls falling away, indicating he is in a deeper part of the well.",
+          "prompt_eval_count": 1053,
+          "eval_count": 176
+        },
+        {
+          "chunk": 26,
+          "text": "The narrator entered a vast, dimly lit arched cavern, seeing only the flicker of a match. Great, shadowy shapes resembling machines rose from the darkness, casting grotesque shadows. The air smelled of fresh blood, and the narrator noticed a white metal table with what appeared to be a meal. He deduced the Morlocks were carnivorous. The match burned out, and the narrator felt a strange, unpleasant odor. He was touched by unseen hands and heard whispers. The narrator realized he was ignorant of the Morlocks' ways and shouted, causing them to retreat. He struck another match to escape, using a scrap of paper to extend the light. The Morlocks returned, and he struck a third match to enter a narrow tunnel. The narrator lay down to avoid dizziness from the pump below, and the Morlocks approached again. He struck a fourth match to reach the opening, but the light was soon extinguished. The narrator lay down again, and the Morlocks pattered like rain, trying to pull him back. He struck a fifth match, and the light almost",
+          "prompt_eval_count": 1049,
+          "eval_count": 220
+        },
+        {
+          "chunk": 27,
+          "text": "The passage describes a climber's struggle against Morlocks, who attempt to hold him back. After successfully climbing, the climber feels nauseous and disoriented. He briefly recalls moments with Weena and other Eloi before lapsing into unconsciousness. The climber then reflects on his situation, noting that his hope for escape has been undermined by his encounters with the Morlocks. He speculates that the Morlocks might be the descendants of a previous, more advanced human civilization, now subterranean and hostile to the surface-dwelling Eloi. The climber recalls seeing meat in the Underground and wonders if the Morlocks are capable of such behavior. He recalls the Morlocks' clothing, suggesting they maintain their needs through habit. The climber's thoughts turn to the Eloi's potential return to a state of fear, hinting at a cycle of human evolution and societal change.",
+          "prompt_eval_count": 1047,
+          "eval_count": 181
+        },
+        {
+          "chunk": 28,
+          "text": "The narrator, who is immune to fear, reflects on his journey through time. He wanders along the Thames Valley, noting the ease with which Morlocks could climb buildings and trees. He recalls the Palace of Green Porcelain and decides to seek refuge there. Weena, his companion, grows tired and wants to return home, but the narrator convinces her to stay, explaining it is a place of safety from her fear. As they approach the palace, the narrator's senses become heightened, and he imagines the Morlocks waiting for the night. He speculates about why they took his time machine. The journey continues into the night, and the narrator comforts Weena, who falls asleep in his arms. They walk through a valley, and the narrator almost steps into a river. The story ends with the narrator and Weena in a dim valley, near a statue.",
+          "prompt_eval_count": 1051,
+          "eval_count": 177
+        },
+        {
+          "chunk": 29,
+          "text": "The narrator, weary from the day's adventures, saw a thick, dark wood blocking his path. He hesitated, unsure of his direction, and decided to spend the night on the open hill rather than venture into the woods. Weena, his companion, was asleep. The narrator wrapped her in his jacket and waited for the moonrise, feeling comforted by the stars. He noticed a new bright red star and the Milky Way, which he recognized from his past. The narrator reflected on the vast distances and movements of stars, imagining the erasure of human history and the existence of the Morlocks. He dismissed thoughts of the Morlocks and Weena, who was sleeping peacefully under the stars. Throughout the night, he tried to discern the old constellations in the new sky. The dawn broke, and the narrator found no Morlocks. He walked into the green and pleasant wood, where they found fruit to eat. The narrator thought again about the meat he had seen, but dismissed the thought, feeling the fear was unreasonable.",
+          "prompt_eval_count": 1044,
+          "eval_count": 210
+        },
+        {
+          "chunk": 30,
+          "text": "The passage describes the narrator's encounter with the Eloi, a peaceful, seemingly human-like race, and the Morlocks, their predatory subterranean counterparts. The narrator feels pity for the Eloi, believing they were once humans who had subsisted on less refined food sources. He considers the Eloi less human and more distant from their cannibalistic ancestors. The narrator reflects on the Eloi's lack of prejudice against human flesh and their lack of intelligence, leading him to view them as mere livestock. He also notes the presence of a girl named Weena, who dances with him. The narrator attempts to rationalize his situation, viewing it as a punishment for human selfishness. He decides to find a safe refuge, secure weapons, and possibly find a means of fire and a way to enter the White Sphinx, which he believes contains the Time Machine. The narrator also resolves to bring Weena to their new home. The passage ends with the narrator discovering a palace of porcelain, which he initially interprets as a museum, but later realizes contains an extinct creature's skeleton.",
+          "prompt_eval_count": 1050,
+          "eval_count": 218
+        },
+        {
+          "chunk": 31,
+          "text": "The passage describes a museum gallery containing the remains of a Brontosaurus and old glass cases. The narrator's hypothesis about the gallery's age is confirmed. The narrator finds remnants of ancient fossils and speculates that they were removed by Morlocks. The narrator then explores a gallery with sloping shelves, finding it silent and dusty. Weena, who had been rolling a sea urchin, joins the narrator, who is initially surprised by the ancient artifacts but later finds the fossils less interesting. The narrator then enters a gallery with a downward-sloping floor, lit by white globes. Here, he encounters corroded and broken machines, which he finds intriguing. Suddenly, Weena approaches, startling the narrator and drawing attention to the gallery's sloping floor. The passage ends with a footnote suggesting the floor might not actually slope.",
+          "prompt_eval_count": 1048,
+          "eval_count": 170
+        },
+        {
+          "chunk": 32,
+          "text": "The passage describes the narrator's journey through a darkened gallery, encountering increasing danger from Morlocks. Initially, he focuses on examining machines but becomes aware of the gallery's gradual descent into darkness. His attention is drawn to the presence of Morlocks, and he realizes the futility of his academic pursuits. He decides to use a machine to create a weapon, resulting in a mace. The narrator then takes Weena and explores a larger gallery, finding matches. He uses these matches to create a makeshift dance, which pleases Weena. The narrator reflects on the improbability of the matches surviving for so long, considering their potential use in future discoveries.",
+          "prompt_eval_count": 1054,
+          "eval_count": 134
+        },
+        {
+          "chunk": 33,
+          "text": "The narrator found a sealed jar containing camphor, mistaking it for paraffin wax. He initially considered throwing it away but later decided to keep it, remembering its flammability and deciding to carry it. He did not find any explosives or means to break the bronze doors. He decided to use his iron crowbar as his primary tool. The passage describes his exploration of a gallery filled with rusted weapons, idols from various cultures, and eventually, dynamite cartridges. He hesitated before testing the cartridges, only to find them dummies. The narrator then rested in a courtyard within the palace, where he discovered matches and camphor. He decided to spend the night in the open, protected by a fire. The passage ends with the narrator planning to continue his journey the next morning, using his crowbar and matches as his primary defenses.",
+          "prompt_eval_count": 1060,
+          "eval_count": 174
+        },
+        {
+          "chunk": 34,
+          "text": "The passage describes a journey through a dark forest where the narrator, Weena, and another character encounter Morlocks. The narrator gathers firewood and prepares to light a fire to guide them through the woods. However, they are interrupted by the sight of three Morlock figures lurking in the bushes. The narrator, overcome by sleep and fever, decides to light the fire to mislead the Morlocks and ensure their safety. The fire, however, attracts the Morlocks, who attempt to attack the narrator. The narrator, with Weena clinging to him, manages to light a match and see the Morlocks' backs, but is soon overwhelmed by the darkness and the Morlocks' approach.",
+          "prompt_eval_count": 1058,
+          "eval_count": 139
+        },
+        {
+          "chunk": 35,
+          "text": "The passage describes a desperate situation where the narrator, amidst the trees, encounters Morlocks and a fainting Weena. Initially, the narrator attempts to revive Weena by lighting a camphor, which repels the Morlocks. However, confusion sets in when the narrator realizes they are lost and unsure of their direction. The narrator decides to build a fire and encamp where they are, but the fire attracts Morlocks, who attack. The narrator fights back, using the iron mace to fend off the Morlocks, and eventually manages to free themselves from their grasp. Despite the danger, the narrator resolves to fight back against the Morlocks, determined to make them pay for their attack on Weena.",
+          "prompt_eval_count": 1055,
+          "eval_count": 144
+        },
+        {
+          "chunk": 36,
+          "text": "The passage describes a terrifying encounter with Morlocks, who are initially seen as a threat. The narrator initially feels a higher pitch of excitement and movement, but none of the Morlocks come close. Hope arises when the narrator considers the possibility that the Morlocks might be afraid. The darkness then seems to glow, revealing the Morlocks around the narrator, who initially sees them as white but later recognizes them as reddish. The narrator then notices a red spark and hears the sounds of burning wood, leading to a realization of the Morlocks' flight.\n\nThe narrator then sees flames from a forest fire and searches for Weena, who is not there. The narrator follows the Morlocks' path, narrowly escaping them and witnessing a Morlock entering the fire. The narrator then encounters a group of blinded Morlocks, striking them with his iron bar out of fear. The narrator realizes the Morlocks' helplessness and stops attacking. Despite this, the narrator continues to be wary of the Morlocks and the approaching fire.\n\nThe passage ends with the narrator sitting on a hilltop, observing the blind Morlocks",
+          "prompt_eval_count": 1050,
+          "eval_count": 220
+        },
+        {
+          "chunk": 37,
+          "text": "The passage describes the narrator's search for traces of Weena and his relief at her presumed escape. He then recounts his discovery of matches in his pocket, suggesting the box had leaked before it was lost. The narrator reflects on the beauty and complacency of the Overworld inhabitants, who had achieved a balanced society but were ultimately doomed. He notes that nature's law of intellectual versatility compensates for change and danger, and he speculates that the perfect state of the Underworld lacked absolute permanency. The passage ends with the narrator observing that the Underworld, in contact with machinery, retained more initiative than the Overworld, turning to old habits when other resources were exhausted.",
+          "prompt_eval_count": 1044,
+          "eval_count": 136
+        },
+        {
+          "chunk": 38,
+          "text": "The passage describes the narrator's last view of the world in 802,701, where they encountered a tranquil scene, feeling safe from Morlocks. After a refreshing sleep, the narrator approached a White Sphinx, only to find its bronze valves open. This unexpected discovery led to a meek surrender, as the Time Machine was revealed inside. The narrator, however, was trapped when the bronze panels slid shut, revealing the Morlocks. The narrator managed to escape by lighting a match, but the matches were of a type that only lit from a box. The narrator fought off the Morlocks, narrowly escaping. Eventually, the narrator managed to fix the lever and escape, finding themselves in the same grey light as before. The passage then shifts to describe the narrator's disoriented state during their time travel, where they were unstable in the saddle and confused about their destination. The narrator discovered they had traveled forward in time, with the indicators showing rapid forward motion. As they continued, the narrator noticed a peculiar change in the appearance of things, with the greyness darkening despite",
+          "prompt_eval_count": 1053,
+          "eval_count": 220
+        },
+        {
+          "chunk": 39,
+          "text": "The passage describes a strange twilight that gradually envelops the Earth, with the sun rising and setting without a clear cycle. The sun appears as a large, red, motionless orb, and the moon has disappeared. The stars have slowed and become mere points of light. The Earth has settled with one face to the sun, similar to how the moon faces Earth. The narrator cautiously reverses his motion, and the environment gradually reveals itself: harshly reddish rocks, a desolate beach, and a thick layer of salt. The sky is inky black with bright, steady stars, and the sea is calm, with a slight, oily swell. The narrator feels a sense of oppression and suspects the air is less dense than today's. He hears a harsh scream and sees a large, crab-like creature moving towards him. The creature has many legs, large claws, and long antennae, with a greenish crust on its back.",
+          "prompt_eval_count": 1045,
+          "eval_count": 190
+        },
+        {
+          "chunk": 40,
+          "text": "The passage describes the narrator's encounter with a horde of monstrous crabs on a desolate beach. The crabs, with their evil eyes and appetites, threaten the narrator. After fleeing, the narrator realizes the crabs have vanished, leaving behind only a few lifeless green patches. The narrator then observes a lunar eclipse, suspecting it might be caused by a planet's transit near Earth. The environment is described as silent and devoid of life, save for the faint sounds of the sea. The narrator's observations and thoughts are conveyed, highlighting the desolate and eerie atmosphere.",
+          "prompt_eval_count": 1050,
+          "eval_count": 119
+        },
+        {
+          "chunk": 41,
+          "text": "The passage describes the narrator's experience during a solar eclipse, where the landscape and sky transform into a state of profound darkness and intense cold. The distant hills vanish, and a black shadow engulfs the narrator. The narrator feels overwhelmed by the cold and darkness, leading to a fainting spell. The narrator then returns to the machine, feeling dizzy and unsure about the journey. Upon regaining consciousness, the narrator observes strange, moving objects in the sea. The narrator then recounts his return to the laboratory, noting peculiarities in Mrs. Watchett's movements and seeing the machine's journey from the south-east to the north-west. The narrator then describes his return to his workshop, feeling a mix of relief and disbelief. Finally, he explains that he had been telling the story to someone, who he does not identify, after eating and washing.",
+          "prompt_eval_count": 1047,
+          "eval_count": 171
+        },
+        {
+          "chunk": 42,
+          "text": "The passage describes a Time Traveller recounting strange adventures to a group in an old room. Initially skeptical, the group's reactions are varied—some are still in the dark, others are absorbed or fidgeting. The Time Traveller, who doubts his own story, reveals that the events occurred during a time travel trip. He shows them a damaged time machine, which he claims is real. The group, including the Medical Man, Editor, Journalist, and others, initially dismiss the story as a lie or a prophecy. The Time Traveller's final statement that the story was true and his apology for bringing them out in cold weather conclude the scene.",
+          "prompt_eval_count": 1042,
+          "eval_count": 134
+        },
+        {
+          "chunk": 43,
+          "text": "The author shared a cab with the Editor, who dismissed the story as a \"gaudy lie.\" The author was unable to form a conclusion and spent the night pondering the tale. The next day, the author visited the Time Traveller, who was in the laboratory. Upon touching the Time Machine, the author felt its instability and recalled childhood fears. The author returned to the smoking room to find the Time Traveller absent, only to discover that the Time Machine and laboratory were empty. The author realized the Time Traveller had left, and a servant confirmed no one had come out the way. The author feared the Time Traveller might never return, as he had not been heard from in three years. The author wonders if the Time Traveller might have been swept back in time or might still be wandering in the distant past or future.",
+          "prompt_eval_count": 1056,
+          "eval_count": 170
+        },
+        {
+          "chunk": 44,
+          "text": "The passage suggests that the author believes the current era of weak experimentation, fragmented theories, and mutual discord is not the pinnacle of human achievement. The author, however, remains optimistic, seeing the future as a vast ignorance illuminated by memories of human kindness. Comforted by two shriveled, brown, and brittle white flowers, the author acknowledges that even in times of decline, gratitude and mutual tenderness persist.",
+          "prompt_eval_count": 298,
+          "eval_count": 83
+        }
+      ],
+      "summary": "**Master Summary**\n\nAn Invention by H. G. Wells, the Time Machine is a narrative that explores the concept of four-dimensional geometry, where a person's life experiences are represented as sections of a four-dimensional being. The Time Traveller, with his grey eyes shining and animated, presented this idea with examples such as a man's developmental portraits at different ages, arguing that time is a fourth dimension of space, similar to the other three dimensions of length, width, and height. The Medical Man questioned this, suggesting that time is different from other dimensions because it is often treated as something separate. The Time Traveller countered.\n\nThe passage also describes a traveler looking into a distant future through a time machine. Initially, the traveler is filled with dread at the sight of a hazy, weather-worn figure that seems to advance and recede with the hail. The traveler's fear intensifies as they contemplate the potential horrors of a future where cruelty has become common and humanity has degenerated. The traveler then encounters a group of beautiful, fragile figures in rich robes, who appear to be welcoming. The traveler's initial fear dissipates as they are greeted.\n\nAdditionally, the passage describes a journey through a dark forest where the narrator, Weena, and another character encounter Morlocks. The narrator, overcome by sleep and fever, decides to light a fire to mislead the Morlocks and ensure their safety. However, the fire attracts the Morlocks, who attempt to attack the narrator. The narrator, with Weena clinging to him, manages to light a match and see the Morlocks' backs, but is soon overwhelmed by the darkness and the Morlocks' approach. The narrator, feeling confused and unsure of their direction, decides to build a fire and encamp where they are. However, the fire attracts the Morlocks, who attack. The narrator fights back, using an iron mace to fend off the Morlocks, and eventually manages to free themselves from their grasp. Despite the danger, the narrator resolves to fight back against the Morlocks, determined to make them pay for their attack on Weena.\n\nThe passage concludes with a terrifying encounter with Morlocks, who are initially seen as a threat. The narrator initially feels a higher pitch of excitement and movement, but none of the Morlocks come close. Hope arises when the narrator considers the possibility that the Morlocks might be afraid. The darkness then seems to glow, revealing the Morlocks around the narrator, who initially sees them as white but later recognizes them as reddish. The narrator then notices a red spark and hears a faint sound, indicating the presence of a Morlock.",
+      "map_seconds": 193.33,
+      "reduce_seconds": 36.59,
+      "reduce_calls": 9,
+      "reduce_prompt_eval_counts": [
+        1594,
+        1460,
+        1511,
+        1529,
+        1519,
+        302,
+        1333,
+        591,
+        705
+      ],
+      "rouge": {
+        "rouge1": 0.2345,
+        "rouge2": 0.0484,
+        "rougeL": 0.1414
+      }
+    }
+  ],
+  "baseline": {
+    "summary": "**Summary:**\n\nThe Time Traveller begins by engaging his audience in a discussion about the nature of space and time, challenging the conventional understanding of geometry and dimensions. He introduces the concept of a fourth dimension, which he defines as the dimension of time, alongside the three spatial dimensions. The Time Traveller uses the analogy of a cube to illustrate how a cube can exist in a single instant, highlighting the distinction between a cube's existence and its duration. He then elaborates on the concept of the fourth dimension, explaining that it is a way of looking at time, and that our consciousness moves along this dimension. The Time Traveller also mentions that some people have misconstrued this idea, leading to the popular notion of a fourth dimension. He then proceeds to discuss his own work on a geometry of four dimensions, which he claims reveals curious insights into the nature of existence, including the representation of a person's life as a series of three-dimensional sections of their four-dimensional being. The introduction sets the stage for the exploration of time travel and the exploration of different epochs in the novel.",
+    "input_tokens": 1228,
+    "seconds": 5.03,
+    "prompt_eval_count": 1269,
+    "rouge": {
+      "rouge1": 0.3104,
+      "rouge2": 0.0541,
+      "rougeL": 0.1731
+    }
+  }
+}
