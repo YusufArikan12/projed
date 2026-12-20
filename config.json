@@ -1,0 +1,18 @@
+{
+  "model": "qwen2.5:3b-instruct-q4_K_M",
+  "tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+  "ollama_version": "0.40.12",
+  "num_ctx": 2048,
+  "model_max_context": 32768,
+  "chunk_sizes": [700, 1000],
+  "temperature": 0.0,
+  "seed": 42,
+  "map_max_tokens": 220,
+  "reduce_max_tokens": 700,
+  "baseline_max_tokens": 700,
+  "overlap_tokens": 0,
+  "source_path": "data/source.txt",
+  "reference_path": "data/reference_summary.txt",
+  "ollama_url": "http://localhost:11434"
+}
+
