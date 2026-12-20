@@ -1,0 +1,6 @@
+{
+  "source_tokens": 42947,
+  "source_characters": 182871,
+  "tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+  "excerpt_tokens": 2400
+}
