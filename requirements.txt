@@ -1,0 +1,5 @@
+requests>=2.32,<3
+transformers>=4.45,<5
+rouge-score>=0.1.2,<1
+truststore>=0.10.5,<1
+
