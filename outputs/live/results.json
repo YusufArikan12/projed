@@ -1,0 +1,122 @@
+{
+  "settings": {
+    "model": "qwen2.5:3b-instruct-q4_K_M",
+    "tokenizer": "Qwen/Qwen2.5-3B-Instruct",
+    "ollama_version": "0.40.12",
+    "num_ctx": 2048,
+    "model_max_context": 32768,
+    "chunk_sizes": [
+      700,
+      1000
+    ],
+    "temperature": 0.0,
+    "seed": 42,
+    "map_max_tokens": 220,
+    "reduce_max_tokens": 700,
+    "baseline_max_tokens": 700,
+    "overlap_tokens": 0,
+    "source_path": "data/source.txt",
+    "reference_path": "data/reference_summary.txt",
+    "ollama_url": "http://localhost:11434"
+  },
+  "source_tokens": 42947,
+  "reference_path": "data\\live_reference_summary.txt",
+  "reference_sha256": "f02741611a293547ab51392c4d12ceafc90840776c70df86cd1d227e3392290b",
+  "runs": [
+    {
+      "chunk_size": 600,
+      "chunks": 5,
+      "map_outputs": [
+        {
+          "chunk": 1,
+          "text": "**The Time Machine**\n\nAn Invention by H. G. Wells\n\n**CONTENTS**\n\nI. Introduction  \nII. The Machine  \nIII. The Time Traveller Returns  \nIV. Time Travelling  \nV. In the Golden Age  \nVI. The Sunset of Mankind  \nVII. A Sudden Shock  \nVIII. Explanation  \nIX. The Morlocks  \nX. When Night Came  \nXI. The Palace of Green Porcelain  \nXII. In the Darkness  \nXIII. The Trap of the White Sphinx  \nXIV. The Further Vision  \nXV. The Time Traveller’s Return  \nXVI. After the Story  \nEpilogue\n\n**I. Introduction**\n\nThe Time Traveller, speaking earnestly, expounded a complex matter to us. His eyes sparkled, and his usually pale face was flushed and animated. The fire burned brightly, and the soft radiance of the incandescent lights in the silver lilies illuminated the bubbles in our glasses. Our chairs, his patented design, embraced and caressed us rather than merely accommodating us. The atmosphere",
+          "prompt_eval_count": 651,
+          "eval_count": 220
+        },
+        {
+          "chunk": 2,
+          "text": "The passage discusses the concept of the fourth dimension, which the Time Traveller explains as a way of looking at time, distinct from the three spatial dimensions. The Traveller notes that many people overlook this concept, often confusing it with the idea of a fourth spatial dimension. The Traveller mentions that some philosophers have proposed a four-dimensional geometry, but this idea is not widely understood. The Traveller then describes how a man, the Provincial Mayor, seems to grasp the concept, likening it to representing a three-dimensional object on a two-dimensional surface. The Traveller reveals that he has been working on a four-dimensional geometry and shares some of his findings, including a series of portraits of a person at different ages, suggesting that these could be three-dimensional sections of a four-dimensional being.",
+          "prompt_eval_count": 656,
+          "eval_count": 158
+        },
+        {
+          "chunk": 3,
+          "text": "The Time Traveller explains that scientific people understand time as a fourth dimension of space, illustrated by a weather record. He argues that the mercury's movement along the line in the record is akin to movement along the Time Dimension. The Medical Man questions why time is considered distinct and why it cannot be freely traversed like other dimensions of space. The Time Traveller counters by noting that while humans can move freely in two dimensions of space (right and left, backward and forward), they are limited in vertical movement by gravity. The Medical Man suggests that balloons provided some freedom of vertical movement, but even before balloons, humans could move up and down. The Time Traveller emphasizes that humans always move away from the present moment, with their mental existence moving uniformly along the Time Dimension from birth to death. The Psychologist points out that one can move back in time by recalling an incident, but cannot stay in the past. The Time Traveller sees this as the foundation of his discovery, asserting that humans can indeed move about in time, albeit with limitations.",
+          "prompt_eval_count": 645,
+          "eval_count": 211
+        },
+        {
+          "chunk": 4,
+          "text": "The Time Traveller proposes a machine that can travel through any direction of space and time, which he claims will be useful for historians and allow for time travel. Filby, the Very Young Man, and the Medical Man express skepticism, while the Psychologist suggests it could verify historical accounts. The Time Traveller emphasizes the machine's potential for experimental verification. The Psychologist, feeling exhausted, suggests the machine could verify historical events, such as the Battle of Hastings. The Medical Man raises concerns about attracting attention to such a device. The Time Traveller then leaves the room, seemingly dismissing their skepticism. The Psychologist expresses curiosity about what the Time Traveller might have, while the Medical Man dismisses it as a trick.",
+          "prompt_eval_count": 641,
+          "eval_count": 146
+        },
+        {
+          "chunk": 5,
+          "text": "The conjuror attempted to recount a performance he had seen at Burslem, but before he could finish, the Time Traveller returned.",
+          "prompt_eval_count": 96,
+          "eval_count": 30
+        }
+      ],
+      "summary": "**Master Summary: The Time Machine by H. G. Wells**\n\nThe Time Traveller, in an earnest and animated manner, expounded a complex concept to the group. His eyes sparkled, and his usually pale face was flushed. The room was illuminated by a bright fire and soft radiance from silver lilies, with the bubbles in their glasses adding to the ambiance. The chairs, designed by the Time Traveller, embraced and caressed the guests rather than merely accommodating them. The atmosphere was one of intellectual engagement.\n\nThe Time Traveller introduced the concept of the fourth dimension, distinguishing it from the three spatial dimensions. He noted that many people overlook this concept, often confusing it with the idea of a fourth spatial dimension. He shared that some philosophers have proposed a four-dimensional geometry, though this idea is not widely understood. The Time Traveller revealed that he has been working on a four-dimensional geometry and shared some of his findings, including a series of portraits of a person at different ages, suggesting these could be three-dimensional sections of a four-dimensional being.\n\nThe Time Traveller explained that scientific people understand time as a fourth dimension of space, illustrated by a weather record. He argued that the mercury's movement along the line in the record is akin to movement along the Time Dimension. The Medical Man questioned why time is considered distinct and why it cannot be freely traversed like other dimensions of space. The Time Traveller countered by noting that while humans can move freely in two dimensions of space (right and left, backward and forward), they are limited in vertical movement by gravity. The Medical Man suggested that balloons provided some freedom of vertical movement, but even before balloons, humans could move up and down. The Time Traveller emphasized that humans always move away from the present moment, with their mental existence moving uniformly along the Time Dimension from birth to death.\n\nThe Psychologist pointed out that one can move back in time by recalling an incident, but cannot stay in the past. The Time Traveller saw this as the foundation of his discovery, asserting that humans can indeed move about in time, albeit with limitations. He proposed a machine that could travel through any direction of space and time, which he claimed would be useful for historians and allow for time travel. Filby, the Very Young Man, and the Medical Man expressed skepticism, while the Psychologist suggested it could verify historical accounts. The Time Traveller emphasized the machine's potential for experimental verification. The Psychologist, feeling exhausted, suggested the machine could verify historical events, such as the Battle of Hastings. The Medical Man raised concerns about attracting attention to such a device. The Time Traveller then left the room, seemingly dismissing their skepticism. The Psychologist expressed curiosity about what the Time Traveller might have, while the Medical Man dismissed it as a trick.",
+      "map_seconds": 19.89,
+      "reduce_seconds": 6.59,
+      "reduce_calls": 1,
+      "reduce_prompt_eval_counts": [
+        826
+      ],
+      "rouge": {
+        "rouge1": 0.1421,
+        "rouge2": 0.0488,
+        "rougeL": 0.1009
+      }
+    },
+    {
+      "chunk_size": 800,
+      "chunks": 3,
+      "map_outputs": [
+        {
+          "chunk": 1,
+          "text": "**The Time Machine**\n\nAn Invention by H. G. Wells\n\n**CONTENTS**\n\nI. Introduction\n\nII. The Machine\n\nIII. The Time Traveller Returns\n\nIV. Time Travelling\n\nV. In the Golden Age\n\nVI. The Sunset of Mankind\n\nVII. A Sudden Shock\n\nVIII. Explanation\n\nIX. The Morlocks\n\nX. When Night Came\n\nXI. The Palace of Green Porcelain\n\nXII. In the Darkness\n\nXIII. The Trap of the White Sphinx\n\nXIV. The Further Vision\n\nXV. The Time Traveller’s Return\n\nXVI. After the Story\n\n**EPISODES**\n\nI. Introduction\n\nThe Time Traveller, with his grey eyes shining and twinkling, expounded a complex matter to us. His usually pale face was flushed and animated. The fire burned brightly, and the soft radiance of the incandescent lights in the silver lilies illuminated the bubbles in our glasses. Our chairs, his patented design, embraced and caressed us rather than merely accommodating us. The atmosphere",
+          "prompt_eval_count": 859,
+          "eval_count": 220
+        },
+        {
+          "chunk": 2,
+          "text": "The passage discusses the concept of a fourth dimension, which some philosophers propose as a direction perpendicular to the three spatial dimensions. The Time Traveller explains that this fourth dimension could represent a person's existence across time, with each age being a three-dimensional section of their four-dimensional being. The passage also addresses the idea that time is a fourth dimension of space, suggesting that time can be represented as a line on a weather record, moving up and down. The Medical Man questions why time is treated differently from other dimensions, and the Time Traveller counters by noting that gravity limits vertical movement in space. The Time Traveller then asserts that while humans can move freely in two spatial dimensions, they cannot move freely in the time dimension, implying that time is not as accessible or malleable as space.",
+          "prompt_eval_count": 857,
+          "eval_count": 160
+        },
+        {
+          "chunk": 3,
+          "text": "The passage discusses the Time Traveller's theory that mental existence moves uniformly along the Time-Dimension from birth to death. The Psychologist disagrees, stating that while one can move in all directions of Space, one cannot move in Time. The Time Traveller counters this by suggesting that recalling past events allows one to \"jump back\" in time. He proposes a machine that could travel in any direction of Space and Time, which he claims will be the subject of his investigations into four-dimensional geometry. The Time Traveller also mentions potential uses for such a machine, such as verifying historical events and investing in the future. The passage ends with the Time Traveller leaving the room, followed by the Psychologist's skepticism about the proposed machine's feasibility.",
+          "prompt_eval_count": 855,
+          "eval_count": 150
+        }
+      ],
+      "summary": "**Master Summary: The Time Machine by H. G. Wells**\n\n**The Time Machine** is an invention by H. G. Wells. The novel explores the concept of a fourth dimension, which some philosophers propose as a direction perpendicular to the three spatial dimensions. The Time Traveller explains that this fourth dimension could represent a person's existence across time, with each age being a three-dimensional section of their four-dimensional being. The passage also addresses the idea that time is a fourth dimension of space, suggesting that time can be represented as a line on a weather record, moving up and down. The Time Traveller notes that gravity limits vertical movement in space, and he asserts that while humans can move freely in two spatial dimensions, they cannot move freely in the time dimension, implying that time is not as accessible or malleable as space.\n\nThe Time Traveller theorizes that mental existence moves uniformly along the Time-Dimension from birth to death. The Psychologist disagrees, stating that while one can move in all directions of Space, one cannot move in Time. The Time Traveller counters this by suggesting that recalling past events allows one to \"jump back\" in time. He proposes a machine that could travel in any direction of Space and Time, which he claims will be the subject of his investigations into four-dimensional geometry. The Time Traveller mentions potential uses for such a machine, such as verifying historical events and investing in the future. The passage ends with the Time Traveller leaving the room, followed by the Psychologist's skepticism about the proposed machine's feasibility.",
+      "map_seconds": 12.96,
+      "reduce_seconds": 3.74,
+      "reduce_calls": 1,
+      "reduce_prompt_eval_counts": [
+        593
+      ],
+      "rouge": {
+        "rouge1": 0.2069,
+        "rouge2": 0.0757,
+        "rougeL": 0.163
+      }
+    }
+  ],
+  "baseline": {
+    "summary": "**Summary:**\n\nThe introduction of the Time Traveller, a character who expounds a complex and unconventional concept to a group of listeners. He begins by challenging the conventional understanding of geometry, particularly the idea that a mathematical line or plane has no real existence. He then introduces the concept of the fourth dimension, which he defines as the combination of length, breadth, thickness, and duration. He emphasizes that our perception of time is a result of our consciousness moving along this fourth dimension, which is distinct from the three spatial dimensions. The Time Traveller further elaborates on the concept of a \"four-dimensional geometry,\" explaining how it could represent a four-dimensional being, such as a person, through various stages of their life. The introduction concludes with the Time Traveller's work on this four-dimensional geometry and its curious results, including portraits of a person at different stages of their life. The audience, including a young man and a Provincial Mayor, shows varying levels of engagement and understanding with the Time Traveller's ideas.",
+    "input_tokens": 1228,
+    "seconds": 4.59,
+    "prompt_eval_count": 1269,
+    "rouge": {
+      "rouge1": 0.2311,
+      "rouge2": 0.0628,
+      "rougeL": 0.1689
+    }
+  }
+}
