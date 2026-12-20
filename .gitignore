@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.cache/
+data/source.txt
+data/live_excerpt.txt
+outputs/*
+!outputs/results.json
+!outputs/live/
+outputs/live/*
+!outputs/live/results.json
+
