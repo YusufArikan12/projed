@@ -1,0 +1,127 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >> /F3 << /Type /Font /Subtype /Type1 /BaseFont /Courier >> >> >> /Contents 4 0 R >>
+endobj
+4 0 obj
+<< /Length 5827 >>
+stream
+q
+0.09 0.21 0.35 rg
+BT /F2 8 Tf 52 818 Td (LOCAL MAP-REDUCE SUMMARIZATION) Tj ET
+0.65 0.78 0.79 RG 52 810 m 543 810 l S
+Q
+0.07 0.34 0.40 rg
+BT /F2 21 Tf 52 790 Td (Local Long-Document Summarization) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 8 Tf 52 758 Td (Map-Reduce with Ollama, chunk-size comparison, and ROUGE evaluation) Tj ET
+0.55 0.22 0.08 rg
+BT /F2 9 Tf 52 742 Td (PROVISIONAL SCORES - The current reference was drafted with AI assistance. Replace it with) Tj ET
+0.55 0.22 0.08 rg
+BT /F2 9 Tf 52 729 Td (a human-written reference and rerun score_results.py before submission.) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 707 Td (Student: ____________________     Date: ____________________) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 689 Td (Source: H. G. Wells, The Time Machine, Project Gutenberg eBook 35, plain-text edition.) Tj ET
+0.07 0.34 0.40 rg
+BT /F2 13 Tf 52 671 Td (Method) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 648 Td (The project uses the local Ollama model qwen2.5:3b-instruct-q4_K_M \(3B parameters, Q4_K_M) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 635 Td (quantization\). The model maximum context is 32,768 tokens; the experiment sets num_ctx to) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 622 Td (2,048. Generation uses temperature 0.0, seed 42, and zero chunk overlap. Map outputs are) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 609 Td (limited to 220 tokens; Reduce and baseline outputs are limited to 700 tokens. The Qwen 2.5) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 596 Td (tokenizer is used for counting and chunk construction. Ollama version: 0.40.12.) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 578 Td (The full document contains 42,947 tokens according to the matching Qwen tokenizer. Paragraphs) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 565 Td (are packed up to the selected chunk budget. Oversized paragraphs are split at sentence) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 552 Td (boundaries, with token slicing only as a final fallback. Map summarizes each chunk) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 539 Td (independently. Hierarchical Reduce compresses groups of chunk summaries when the combined) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 526 Td (notes exceed the final context budget. The naive baseline summarizes only the context-limited) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 513 Td (beginning of the source.) Tj ET
+0.07 0.34 0.40 rg
+BT /F2 13 Tf 52 495 Td (Evaluation) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 472 Td (Current scores use an AI-assisted starter reference and are provisional. ROUGE F-measure is) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 459 Td (reported for unigram \(ROUGE-1\), bigram \(ROUGE-2\), and longest-subsequence overlap \(ROUGE-L\).) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 446 Td (Recalculate after writing a human reference.) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 428 Td (+-----------------------+-------------+--------+--------+--------+--------+--------+) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 415 Td (| System                | Chunk tokens| Chunks | ROUGE-1| ROUGE-2| ROUGE-L| Time   |) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 402 Td (+-----------------------+-------------+--------+--------+--------+--------+--------+) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 389 Td (| Map-Reduce            | 700         | 62      | 0.2565  | 0.0485  | 0.1413  | 292.86s |) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 376 Td (| Map-Reduce            | 1,000       | 44      | 0.2345  | 0.0484  | 0.1414  | 229.92s |) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 363 Td (| Truncated beginning   | -           | -      | 0.3104  | 0.0541  | 0.1731  | 5.03s   |) Tj ET
+0.10 0.13 0.17 rg
+BT /F3 9 Tf 52 350 Td (+-----------------------+-------------+--------+--------+--------+--------+--------+) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 8 Tf 52 337 Td (Use py score_results.py to recalculate these scores after replacing the starter with a human-written) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 8 Tf 52 326 Td (reference.) Tj ET
+0.07 0.34 0.40 rg
+BT /F2 13 Tf 52 310 Td (Discussion) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 287 Td (This is a small coverage audit, not a controlled Lost-in-the-Middle benchmark. The opening) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 274 Td (fourth-dimension fact and middle Eloi/Morlocks facts appear; the dying-Earth ending is) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 261 Td (omitted. The 700-token run scored 0.2565/0.0485/0.1413 in 292.86 s; the 1,000-token run scored) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 248 Td (0.2345/0.0484/0.1414 in 229.92 s. The truncated baseline was higher on all three) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 235 Td (\(0.3104/0.0541/0.1731\). Repeated terms in the short reference and nine Reduce calls may) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 222 Td (explain this result. ROUGE measures lexical overlap, not factuality; these scores need a) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 209 Td (human-written reference.) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 191 Td (The English source does not test ROUGE's difficulties with Turkish morphology.) Tj ET
+0.07 0.34 0.40 rg
+BT /F2 13 Tf 52 173 Td (Reproducibility and limitations) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 150 Td (All generation requests are sent to local Ollama. The exact model tag, quantization,) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 137 Td (tokenizer, context length, temperature, seed, and output limits are recorded in config.json.) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 124 Td (Freeze the source, reference, code, results, and report before the deadline. Limitations) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 9 Tf 52 111 Td (include one source, one short reference, a small local model, and lexical evaluation.) Tj ET
+0.10 0.13 0.17 rg
+BT /F1 8 Tf 52 93 Td (Source: Project Gutenberg, The Time Machine, eBook 35, https://www.gutenberg.org/ebooks/35) Tj ET
+0.45 0.50 0.55 rg
+BT /F1 8 Tf 52 32 Td (DRAFT - Page 1 of 1) Tj ET
+endstream
+endobj
+xref
+0 5
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000417 00000 n 
+trailer
+<< /Size 5 /Root 1 0 R >>
+startxref
+6296
+%%EOF
